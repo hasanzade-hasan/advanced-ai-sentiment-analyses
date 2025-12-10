@@ -12,14 +12,14 @@ This repo demonstrates sentiment analysis on a dataset of Azerbaijani sentences 
 
 ## Input Data
 
-The analysis is performed on sentences loaded from `labelled_sentences.csv`. This CSV file contains Azerbaijani sentences along with their ground truth sentiment labels.
+The analysis is performed on sentences loaded from [`labelled_sentences.csv`](https://github.com/hasanzade-hasan/advanced-ai-sentiment-analyses/blob/main/labelled_sentences.csv). This CSV file contains Azerbaijani sentences along with their ground truth sentiment labels.
 
 ## Process
 
 1.  **Loading Data**: The `labelled_sentences.csv` file is loaded into a pandas DataFrame.
 2.  **Sentiment Prediction**: For each sentence in the dataset, sentiment predictions are generated using both the BERT and XLM-RoBERTa models.
 3.  **Accuracy Calculation**: The predicted sentiment labels from each model are compared against the actual (ground truth) labels. A boolean column (`is_correct_bert`, `is_correct_xlm`) indicates whether the prediction was correct.
-4.  **Output**: The results, including original sentences, actual labels, predicted labels, prediction probabilities, and correctness indicators for both models, are saved to a new CSV file named `predicted_labels.csv`.
+4.  **Output**: The results, including original sentences, actual labels, predicted labels, prediction probabilities, and correctness indicators for both models, are saved to a new CSV file named [`predicted_labels.csv`](https://github.com/hasanzade-hasan/advanced-ai-sentiment-analyses/blob/main/predicted_labels.csv).
 5.  **Summary**: The overall accuracy for each model is calculated and printed.
 
 ## Results
