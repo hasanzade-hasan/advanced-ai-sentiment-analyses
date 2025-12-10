@@ -1,0 +1,101 @@
+sentence,label,predicted_label_bert,prob_bert,is_correct_bert,predicted_label_xlm,prob_xlm,is_correct_xlm
+"Bu, tamamilə zibildir; pulumu dərhal geri istəyirəm.",Çox mənfi,Çox mənfi,0.5871,1,Çox mənfi,0.5999,1
+Müştəri xidməti dəhşətli idi və mənə qarşı tamamilə kobud davrandılar.,Çox mənfi,Çox müsbət,0.5329,0,Çox mənfi,0.8164,1
+Həyatımda heç vaxt bu qədər təhqir olunmamışdım və məyus olmamışdım.,Çox mənfi,Çox mənfi,0.4425,1,Çox mənfi,0.5211,1
+Məhsul paramparça gəldi və şəkildəki kimi görünmür.,Çox mənfi,Neytral,0.3151,0,Çox mənfi,0.4302,1
+"Tam bir fırıldaqdır, vaxtınızı və pulunuzu bu fəlakətə sərf etməyin.",Çox mənfi,Çox mənfi,0.6478,1,Çox mənfi,0.8456,1
+Tətbiq hər dəfə açanda donur; tamamilə yararsızdır.,Çox mənfi,Mənfi,0.3510,0,Çox mənfi,0.6376,1
+"Bu yeməyin dadı iyrəncdir və məncə, xəstələnə bilərəm.",Çox mənfi,Çox mənfi,0.3206,1,Neytral,0.4557,0
+"İndiyə qədərki ən pis təcrübə, bu mağazaya bir daha ayaq basmayacağam.",Çox mənfi,Çox müsbət,0.3479,0,Çox mənfi,0.9068,1
+Bütün həftə sonumu məhv etdi və mənə çox stress yaşatdı.,Çox mənfi,Çox mənfi,0.5662,1,Çox mənfi,0.8937,1
+"Dəhşətli keyfiyyət, qutudan çıxardığım anda dağıldı.",Çox mənfi,Çox mənfi,0.3201,1,Çox mənfi,0.4092,1
+Mənə qarşı edilən rəftardan tamamilə qəzəbliyəm.,Çox mənfi,Çox mənfi,0.5432,1,Çox mənfi,0.5391,1
+Bu film vaxt itkisi idi və dözülməz dərəcədə darıxdırıcı idi.,Çox mənfi,Mənfi,0.4737,0,Çox mənfi,0.7451,1
+Otel otağı çirkli idi və həşəratlarla dolu idi.,Çox mənfi,Neytral,0.2923,0,Çox mənfi,0.9198,1
+Bu satıcıya etibar etməyin; onlar yalançı və oğrudurlar.,Çox mənfi,Çox müsbət,0.5787,0,Çox mənfi,0.9166,1
+"Bunu aldığıma, bu il aldığım hər şeydən daha çox peşmanam.",Çox mənfi,Çox mənfi,0.3287,1,Mənfi,0.3756,0
+Səs-küy dözülməz idi və yatmağı qeyri-mümkün edirdi.,Çox mənfi,Mənfi,0.5080,0,Çox mənfi,0.5323,1
+Bu yeniləmə əvvəllər mükəmməl işləyən bütün funksiyaları pozdu.,Çox mənfi,Çox müsbət,0.5639,0,Çox mənfi,0.5699,1
+"İşçilərin davranışı iyrənc idi, şokdayam.",Çox mənfi,Çox mənfi,0.4802,1,Çox mənfi,0.6150,1
+"Bu, noutbuk adına sadəcə biabırçılıqdır.",Çox mənfi,Çox mənfi,0.4049,1,Çox mənfi,0.7251,1
+Bunu düşmənimə belə tövsiyə etməzdim.,Çox mənfi,Çox müsbət,0.2642,0,Çox mənfi,0.5873,1
+"Çatdırılma bir həftə gecikdi, bu da bezdirici idi.",Mənfi,Çox mənfi,0.5408,0,Çox mənfi,0.9159,0
+"Yemək normal idi, amma soyuq və sulu gəldi.",Mənfi,Mənfi,0.4070,1,Çox mənfi,0.6746,0
+Bu cihazın batareya ömrü məni çox da heyran etmədi.,Mənfi,Mənfi,0.3641,1,Çox mənfi,0.6449,0
+Kitabın süjeti bir az zəif idi və izləmək çətin idi.,Mənfi,Neytral,0.4994,0,Çox mənfi,0.7533,0
+Əldə etdiyiniz keyfiyyətə görə qiyməti bir az bahadır.,Mənfi,Neytral,0.4815,0,Mənfi,0.4776,1
+"Köynək cəmi bir yumaqdan sonra daraldı, bu da məyusedicidir.",Mənfi,Çox mənfi,0.5639,0,Çox mənfi,0.5133,0
+Müştəri xidmətinin e-poçtuma cavab verməsi çox uzun çəkdi.,Mənfi,Neytral,0.2684,0,Çox mənfi,0.4413,0
+İnterfeys yöndəmsizdir və istifadəçi üçün o qədər də rahat deyil.,Mənfi,Neytral,0.4276,0,Çox mənfi,0.7458,0
+Parçanın fakturasını bəyənmədim; bədəni qaşındırır.,Mənfi,Mənfi,0.3802,1,Çox mənfi,0.8361,0
+"Foyedə qəribə bir iy var idi, amma otaq yaxşı idi.",Mənfi,Neytral,0.4273,0,Neytral,0.4235,0
+"İçdiyim ən yaxşı kofe deyildi, dadı bir az yanıq gəlirdi.",Mənfi,Neytral,0.2580,0,Çox mənfi,0.4958,0
+Təlimatlar aydın deyildi və onu yığarkən əziyyət çəkdim.,Mənfi,Mənfi,0.3949,1,Çox mənfi,0.6220,0
+Bu qiymətə daha çox funksiya gözləyirdim.,Mənfi,Çox müsbət,0.3752,0,Mənfi,0.4000,1
+Bağlantı arabir kəsilir.,Mənfi,Neytral,0.3842,0,Çox mənfi,0.4550,0
+Rənglər canlıda veb-saytdakından daha solğundur.,Mənfi,Neytral,0.3572,0,Mənfi,0.5295,1
+"İşləyir, amma görünüşünü çox çirkin hesab edirəm.",Mənfi,Neytral,0.5719,0,Çox mənfi,0.7614,0
+Porsiya ölçüləri axşam yeməyi üçün çox kiçik idi.,Mənfi,Mənfi,0.4433,1,Çox mənfi,0.4617,0
+"Yəqin ki, bu markanı bir daha almayacağam.",Mənfi,Neytral,0.3635,0,Çox mənfi,0.6690,0
+Səs keyfiyyəti zəifdir və bas çatışmır.,Mənfi,Neytral,0.3901,0,Çox mənfi,0.7412,0
+"Ümumilikdə orta səviyyəli bir təcrübə idi, xüsusi bir şey yoxdur.",Mənfi,Neytral,0.5801,0,Mənfi,0.6766,1
+Bağlama çərşənbə axşamı saat 16:00-da çatdırıldı.,Neytral,Çox mənfi,0.4676,0,Mənfi,0.8352,0
+Ayaqqabının mavi versiyasını sifariş etdim.,Neytral,Neytral,0.2710,1,Mənfi,0.6495,0
+İclasın bir saat davam etməsi planlaşdırılır.,Neytral,Neytral,0.3040,1,Mənfi,0.5769,0
+Bu model 64 GB yaddaş sahəsi ilə gəlir.,Neytral,Çox müsbət,0.4809,0,Mənfi,0.8364,0
+"Zəhmət olmasa, istifadəçi təlimatı üçün 50-ci səhifəyə baxın.",Neytral,Neytral,0.3288,1,Mənfi,0.7745,0
+Restoran 5-ci küçə ilə Main küçəsinin kəsişməsində yerləşir.,Neytral,Çox müsbət,0.3554,0,Mənfi,0.8519,0
+Mən bu məhsulu üç aydır istifadə edirəm.,Neytral,Çox mənfi,0.3257,0,Neytral,0.4728,1
+Bu gün hava buludludur.,Neytral,Çox mənfi,0.4430,0,Neytral,0.5405,1
+Bu masanın ölçüləri nə qədərdir?,Neytral,Neytral,0.3451,1,Mənfi,0.6150,0
+Film saat 20:00-da başlayır və 22:30-da bitir.,Neytral,Çox mənfi,0.2530,0,Mənfi,0.8045,0
+"O, açarları piştaxtanın üzərinə qoydu.",Neytral,Çox mənfi,0.5040,0,Mənfi,0.4700,0
+"Bu tərkib siyahısına un, şəkər və yumurta daxildir.",Neytral,Müsbət,0.3238,0,Mənfi,0.7702,0
+Avtobus hər 15 dəqiqədən bir gəlir.,Neytral,Çox mənfi,0.3855,0,Mənfi,0.8326,0
+Hazırda komandadan cavab gözləyirəm.,Neytral,Müsbət,0.3618,0,Mənfi,0.7093,0
+Divarlar bozun açıq tonuna boyanıb.,Neytral,Mənfi,0.4420,0,Çox mənfi,0.6704,0
+"Məlumatlar göstərir ki, istifadə axşam saatlarında pik həddə çatır.",Neytral,Neytral,0.3026,1,Mənfi,0.6656,0
+Menyuda üç seçim mövcuddur.,Neytral,Çox müsbət,0.3587,0,Mənfi,0.6328,0
+"O, məndən xəbərləri görüb-görmədiyimi soruşdu.",Neytral,Çox müsbət,0.2403,0,Mənfi,0.5683,0
+Temperatur hazırda 22 dərəcə Selsidir.,Neytral,Neytral,0.3261,1,Mənfi,0.7328,0
+50 dollardan yuxarı sifarişlər üçün standart çatdırılma pulsuzdur.,Neytral,Neytral,0.2240,1,Mənfi,0.7611,0
+Qulaqlıqlar rahatdır və səs keyfiyyəti yaxşıdır.,Müsbət,Neytral,0.3955,0,Neytral,0.5459,0
+Kafenin atmosferini bəyəndim; çox rahat idi.,Müsbət,Mənfi,0.4707,0,Neytral,0.8559,0
+"Bu, tam olaraq vəd etdiyini yerinə yetirən sağlam bir məhsuldur.",Müsbət,Çox müsbət,0.5734,0,Neytral,0.7289,0
+İşçilər köməkçil oldular və suallarımı cavablandırdılar.,Müsbət,Çox müsbət,0.4265,0,Mənfi,0.4955,0
+"Qiymətinə görə kifayət qədər yaxşı dəyərdir, mən razıyam.",Müsbət,Müsbət,0.4060,1,Neytral,0.7577,0
+"Yeməkdən, xüsusən də desertdən həzz aldım.",Müsbət,Çox mənfi,0.4433,0,Neytral,0.5407,0
+Çatdırılma gözlədiyimdən daha sürətli oldu.,Müsbət,Neytral,0.3556,0,Neytral,0.4830,0
+"Əvvəlki versiyadan daha yaxşı, xoş bir yeniləmədir.",Müsbət,Müsbət,0.4714,1,Neytral,0.8196,0
+"İndiyə qədər hər şey yaxşı işləyir, şikayətim yoxdur.",Müsbət,Neytral,0.2567,0,Neytral,0.4440,0
+Tətbiqdə naviqasiya asandır və təmiz görünür.,Müsbət,Müsbət,0.3655,1,Neytral,0.4727,0
+"Başqa birinə ehtiyacım olsa, bunu yenə alardım.",Müsbət,Neytral,0.3926,0,Mənfi,0.4490,0
+Ümumilikdə xoş bir təcrübə.,Müsbət,Müsbət,0.5626,1,Neytral,0.9078,0
+Material yumşaq və davamlı hiss olunur.,Müsbət,Neytral,0.3361,0,Mənfi,0.4234,0
+Problemi tez həll etməyə kömək etdi.,Müsbət,Neytral,0.3194,0,Neytral,0.4208,0
+Dadlı yemək və münasib qiymətlər.,Müsbət,Çox müsbət,0.4566,0,Neytral,0.6435,0
+Alış-verişimdən məmnunam.,Müsbət,Çox müsbət,0.4287,0,Neytral,0.8585,0
+Ekran parlaqdır və rənglər dəqiqdir.,Müsbət,Neytral,0.3569,0,Mənfi,0.6159,0
+"Qablaşdırma yaxşı işlənib, sağ-salamat gəldi.",Müsbət,Çox müsbət,0.4429,0,Neytral,0.8467,0
+Evdə saxlamaq üçün lazımlı bir alətdir.,Müsbət,Müsbət,0.4499,1,Mənfi,0.5306,0
+Dostlarla izləmək üçün əyləncəli bir film idi.,Müsbət,Çox müsbət,0.4803,0,Neytral,0.7500,0
+"Bu, şübhəsiz ki, indiyə qədər etdiyim ən yaxşı alış-verişdir!",Çox müsbət,Çox müsbət,0.7950,1,Neytral,0.8408,0
+"Nəticələrdən tamamilə heyran qaldım, möhtəşəm iş!",Çox müsbət,Çox müsbət,0.8372,1,Neytral,0.8231,0
+Xidmət qüsursuz idi və işçilər əllərindən gələni etdilər.,Çox müsbət,Çox mənfi,0.5390,0,Mənfi,0.3732,0
+Həmişəyə qədər xatırlayacağım inanılmaz bir təcrübə.,Çox müsbət,Müsbət,0.2857,0,Neytral,0.7731,0
+"Bu məhsulu o qədər sevirəm ki, onsuz yaşaya bilmərəm.",Çox müsbət,Çox müsbət,0.4744,1,Neytral,0.6300,0
+"Yemək nəfis idi, əsl kulinariya şah əsəri.",Çox müsbət,Mənfi,0.3105,0,Neytral,0.8917,0
+"Hər kəsə şiddətlə tövsiyə edirəm, sadəcə mükəmməldir!",Çox müsbət,Çox müsbət,0.7714,1,Neytral,0.6932,0
+Bu tətbiqin nə qədər əla olduğunu ifadə etməyə beş ulduz yetməz.,Çox müsbət,Neytral,0.2917,0,Neytral,0.7065,0
+"Özünüzü aşmısınız, bu mükəmməllikdir.",Çox müsbət,Çox müsbət,0.8264,1,Çox mənfi,0.6061,0
+İnanılmaz dərəcədə sürətli işləyir və hər şeyi gözəl idarə edir.,Çox müsbət,Çox müsbət,0.5578,1,Neytral,0.8366,0
+Otaqdan mənzərə nəfəs kəsəcək qədər gözəl idi.,Çox müsbət,Çox müsbət,0.4294,1,Neytral,0.4968,0
+"Əla keyfiyyət, bazardakı hər şeydən üstündür.",Çox müsbət,Çox müsbət,0.3893,1,Neytral,0.5730,0
+Performansın nə qədər yaxşı olması məni heyrətləndirdi.,Çox müsbət,Çox müsbət,0.6318,1,Neytral,0.4268,0
+Komanda üçün qüsursuz bir qələbə!,Çox müsbət,Çox müsbət,0.4294,1,Neytral,0.7298,0
+"Gözəl hədiyyə üçün təşəkkür edirəm, günümü gözəlləşdirdi!",Çox müsbət,Çox müsbət,0.6882,1,Neytral,0.9255,0
+Parlaq dizayn və yüksək səviyyəli mühəndislik.,Çox müsbət,Çox müsbət,0.6549,1,Mənfi,0.5466,0
+Bunun necə alındığından olduqca məmnunam.,Çox müsbət,Çox mənfi,0.3914,0,Neytral,0.8287,0
+"Tamamilə fantastikdir, bundan daha xoşbəxt ola bilməzdim.",Çox müsbət,Neytral,0.4263,0,Neytral,0.8845,0
+Standartları təyin edən dünya səviyyəli xidmət.,Çox müsbət,Çox müsbət,0.6097,1,Mənfi,0.6092,0
+Əvvəldən sona qədər saf sevinc.,Çox müsbət,Çox müsbət,0.4423,1,Neytral,0.8371,0
