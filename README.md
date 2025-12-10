@@ -1,6 +1,4 @@
-# Advanced AI sentiment analyses
-
-# Sentiment Analysis of Azerbaijani Sentences
+# Advanced AI - Sentiment Analysis of Azerbaijani sentences
 
 This repo demonstrates sentiment analysis on a dataset of Azerbaijani sentences using two different pre-trained transformer models: BERT and XLM-RoBERTa.
 
